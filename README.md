@@ -1,5 +1,7 @@
 # brianbooms-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-brianbooms-brianbooms-mcp-1e1d57d5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-brianbooms-brianbooms-mcp-1e1d57d5)
+
 MCP server for [Brian Booms](https://brianbooms.com)' agent-commerce storefront — ambient music, ringtones, wallpapers, track leases, game licenses, and custom commissions, all buyable by AI agents with USDC on Base via x402.
 
 ## Install
